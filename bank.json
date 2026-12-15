@@ -1,0 +1,302 @@
+[
+  {
+    "n": 21,
+    "question": "Los siguientes son factores de riesgo para este padecimiento, EXCEPTO:",
+    "context": "Mujer de 17 años, primigesta con embarazo de 30 SDG, refiere dos semanas con cefalea y edema de miembros pélvicos. TA 150/90 mmHg., EGO proteínas 310 mg/dl, eritrocitos 3 por campo y leucocitos 5, creatinina 0.7 mg/dl y BUN 8 mg/dl, fondo de ojo normal, recibió esteroide y en la semana 32 se le realizó cesárea. ",
+    "options": [
+      "Embarazo múltiple",
+      "Diabetes mellitus",
+      "Síndrome antifosfolípidos",
+      "Tabaquismo"
+    ],
+    "key": 3,
+    "explanation": "El tabaquismo tiene una asociacion epidemiologica inversa con preeclampsia, pero causa dano maternofetal y nunca se recomienda.",
+    "reference": "ISSHP 2021/2022",
+    "scored": true
+  },
+  {
+    "n": 22,
+    "question": "Mujer de 19 años, habitante de Cancún, con astenia y debilidad de larga evolución. TA 100/60, talla 1.68, peso 51 kg. Creatinina de 0.7 mg/dl., Na 138, K 2.5, Cl 98, calcio 10.1, mg 1.1, pH 7.47, pCO2 45 mmHg, HCO3 32. ¿Cuál es el diagnóstico ácido base de esta paciente (considere valores normales pH 7.4, pCO2 40 mmHg, HCO3 24).",
+    "context": "",
+    "options": [
+      "Acidosis respiratoria y acidosis metabólica",
+      "Alcalosis metabólica y acidosis respiratoria",
+      "Alcalosis metabólica compensada",
+      "Alcalosis metabólica y alcalosis respiratoria"
+    ],
+    "key": 2,
+    "explanation": "HCO3 elevado y pH alcalino. pCO2 esperada = 40 + 0.7 x (32-24) = 45.6 mmHg; compensacion apropiada, no normalizacion del pH.",
+    "reference": "Fisiologia acido-base",
+    "scored": true
+  },
+  {
+    "n": 23,
+    "question": "¿Cuál es el diagnóstico más probable en este caso?",
+    "context": "Mujer de 19 años, habitante de Cancún, con astenia y debilidad de larga evolución. TA 100/60, talla 1.68, peso 51 kg. Creatinina de 0.7 mg/dl., Na 138, K 2.5, Cl 98, calcio 10.1, mg 1.1, pH 7.47, pCO2 45 mmHg, HCO3 32. ",
+    "options": [
+      "Síndrome de Bartter tipo 1",
+      "Síndrome de Bartter tipo 2",
+      "Síndrome de Little",
+      "Síndrome de Gittelman"
+    ],
+    "key": 3,
+    "explanation": "Hipokalemia, hipomagnesemia y alcalosis con presion baja sugieren defecto de NCC (SLC12A3).",
+    "reference": "Consenso KDIGO Gitelman 2017",
+    "scored": true
+  },
+  {
+    "n": 24,
+    "question": "¿Qué otros hallazgos esperaría encontrar en esta enfermedad?",
+    "context": "Mujer de 19 años, habitante de Cancún, con astenia y debilidad de larga evolución. TA 100/60, talla 1.68, peso 51 kg. Creatinina de 0.7 mg/dl., Na 138, K 2.5, Cl 98, calcio 10.1, mg 1.1, pH 7.47, pCO2 45 mmHg, HCO3 32. ",
+    "options": [
+      "Calcio urinario alta y fosforo urinario alto",
+      "Sodio urinario alto y calcio urinario bajo",
+      "Sodio urinario alto y calcio urianario alto",
+      "Sodio urinario bajo y calcio urinario bajo"
+    ],
+    "key": 1,
+    "explanation": "La hipocalciuria es caracteristica; el sodio urinario aislado depende de ingesta y balance.",
+    "reference": "Consenso KDIGO Gitelman 2017",
+    "scored": true
+  },
+  {
+    "n": 25,
+    "question": "¿cuál de los siguientes fármacos podría semejar el mismo trastorno?",
+    "context": "Mujer de 19 años, habitante de Cancún, con astenia y debilidad de larga evolución. TA 100/60, talla 1.68, peso 51 kg. Creatinina de 0.7 mg/dl., Na 138, K 2.5, Cl 98, calcio 10.1, mg 1.1, pH 7.47, pCO2 45 mmHg, HCO3 32. ",
+    "options": [
+      "Diuréticos de asa",
+      "Inhibidores de la anhidrasa carbónica",
+      "Antagonistas de mineralocorticoides",
+      "Diuréticos tiazídicos"
+    ],
+    "key": 3,
+    "explanation": "Las tiazidas inhiben NCC en el tubulo distal.",
+    "reference": "Consenso KDIGO Gitelman 2017",
+    "scored": true
+  },
+  {
+    "n": 26,
+    "question": "Si en este caso la determinación de cloro urinario mostrará un valor de 10 mEq/L ¿Cuál sería un diagnóstico probable?",
+    "context": "Mujer de 19 años, habitante de Cancún, con astenia y debilidad de larga evolución. TA 100/60, talla 1.68, peso 51 kg. Creatinina de 0.7 mg/dl., Na 138, K 2.5, Cl 98, calcio 10.1, mg 1.1, pH 7.47, pCO2 45 mmHg, HCO3 32. ",
+    "options": [
+      "Uso previo de tiazida",
+      "Síndrome de Liddle",
+      "Síndrome de Gittleman",
+      "Síndrome de Bartter"
+    ],
+    "key": 0,
+    "explanation": "Cloro urinario bajo sugiere deplecion de cloro o efecto remoto de diureticos; no prueba por si solo su uso.",
+    "reference": "Fisiologia acido-base",
+    "scored": true
+  },
+  {
+    "n": 27,
+    "question": "¿Cuál de las siguientes aseveraciones es correcta respecto al riesgo de enfermedad renal crónica terminal en donantes de riñón en comparación a personas sanas?",
+    "context": "",
+    "options": [
+      "El riesgo aumentó solo en caso de antecedente familiar de ERC",
+      "La donación renal no confiere un riesgo",
+      "El riesgo aumenta aún sin comorbilidades",
+      "El riesgo aumenta solo en caso de IMC >30"
+    ],
+    "key": 2,
+    "explanation": "El riesgo absoluto suele ser bajo, pero aumenta frente a controles sanos comparables.",
+    "reference": "KDIGO donante vivo 2017",
+    "scored": true
+  },
+  {
+    "n": 28,
+    "question": "El principal factor de riesgo modificable para el desarrollo de ERCT en donadores renales es:",
+    "context": "",
+    "options": [
+      "Hipertensión arterial sistémica",
+      "Obesidad",
+      "Intolerancia a la glucosa",
+      "Dislipidemia"
+    ],
+    "key": 1,
+    "explanation": "La obesidad se asocia con mayor riesgo; no hay un factor modificable universalmente principal.",
+    "reference": "KDIGO donante vivo 2017",
+    "scored": false
+  },
+  {
+    "n": 29,
+    "question": "El principal factor de riesgo no modificable para ERCT en donante:",
+    "context": "",
+    "options": [
+      "Edad en la que se efectuó la donación",
+      "Raza",
+      "Antecedente familiar de ERC",
+      "Sexo masculino"
+    ],
+    "key": 1,
+    "explanation": "El riesgo depende de edad, sexo, antecedentes, ascendencia y poblacion; raza no es un mecanismo biologico por si misma.",
+    "reference": "KDIGO donante vivo 2017",
+    "scored": false
+  },
+  {
+    "n": 30,
+    "question": "El mecanismo fisiopatológico inicial más importante de desarrollo de ERCT en donadores renales es:",
+    "context": "",
+    "options": [
+      "Glomeruloangioesclerosis",
+      "Inflamación intersticial",
+      "Hipertensión glomerular",
+      "Arterioloesclerosis"
+    ],
+    "key": 2,
+    "explanation": "La reduccion de masa nefronal favorece hiperfiltracion adaptativa; no implica inevitable progresion.",
+    "reference": "KDIGO donante vivo 2017",
+    "scored": true
+  },
+  {
+    "n": 31,
+    "question": "¿Cuál es la lesión histopatológica esperada en un donador renal que desarrolla ERC?",
+    "context": "",
+    "options": [
+      "Glomeruloesclerosis global con fibrosis intersticial y atrofia tubular inespecífica",
+      "Nefritis intersticial crónica",
+      "Glomeruloesclerosis focal y segmentaria con fusión completa de procesos podocitarios",
+      "Glomeruloesclerosis focal y segmentaria variedad perihiliar"
+    ],
+    "key": 3,
+    "explanation": "La GEFS perihiliar es compatible con adaptacion a masa nefronal reducida; no es exclusiva ni inevitable.",
+    "reference": "KDIGO glomerulares 2021",
+    "scored": true
+  },
+  {
+    "n": 32,
+    "question": "Mujer de 55 años con hipertensión arterial y diabetes mellitus tipo 2 de 15 años de evolución con control irregular. Antecedente de hipoglucemias frecuentes. TA 150/90 mmHg, glucosa 150 mg/dl, Hb glucosilada 8.9, albúmina 3.9, potasio 4, CO2 18 mEq/L, TFGe 28 ml/min y proteinuria de 4.5g/24 hrs. Su tratamiento desde hace un año incluye atorvastatina, alopurinol, metformina y dapagliflozina ¿Cuál de los siguientes medicamentos está contraindicado en esta pacientes?",
+    "context": "",
+    "options": [
+      "Dapagliflozina",
+      "Metformina",
+      "Alopurinol",
+      "Atorvastatina"
+    ],
+    "key": 1,
+    "explanation": "Metformina contraindicada con TFGe inferior a 30; dapagliflozina puede mantenerse por beneficio renal.",
+    "reference": "KDIGO diabetes 2022",
+    "scored": true
+  },
+  {
+    "n": 33,
+    "question": "¿Cuál sería la meta de hemoglobina glucosilada en esta paciente?",
+    "context": "Mujer de 55 años con hipertensión arterial y diabetes mellitus tipo 2 de 15 años de evolución con control irregular. Antecedente de hipoglucemias frecuentes. TA 150/90 mmHg, glucosa 150 mg/dl, Hb glucosilada 8.9, albúmina 3.9, potasio 4, CO2 18 mEq/L, TFGe 28 ml/min y proteinuria de 4.5g/24 hrs. Su tratamiento desde hace un año incluye atorvastatina, alopurinol, metformina y dapagliflozina ",
+    "options": [
+      "5 a 5.9",
+      "6 a 6.9",
+      "7 a 7.9",
+      "8 a 8.9"
+    ],
+    "key": 2,
+    "explanation": "Por hipoglucemias frecuentes es razonable una meta menos estricta; KDIGO individualiza entre menos de 6.5 y menos de 8%.",
+    "reference": "KDIGO diabetes 2022",
+    "scored": false
+  },
+  {
+    "n": 34,
+    "question": "¿Cuál de los siguientes antidiabéticos requiere ajuste por TFGe en esta paciente?",
+    "context": "Mujer de 55 años con hipertensión arterial y diabetes mellitus tipo 2 de 15 años de evolución con control irregular. Antecedente de hipoglucemias frecuentes. TA 150/90 mmHg, glucosa 150 mg/dl, Hb glucosilada 8.9, albúmina 3.9, potasio 4, CO2 18 mEq/L, TFGe 28 ml/min y proteinuria de 4.5g/24 hrs. Su tratamiento desde hace un año incluye atorvastatina, alopurinol, metformina y dapagliflozina ",
+    "options": [
+      "Pioglitazona",
+      "Liraglutide",
+      "Sitagliptina",
+      "Linagliptina"
+    ],
+    "key": 2,
+    "explanation": "Sitagliptina requiere ajuste renal; linagliptina no.",
+    "reference": "Farmacologia renal",
+    "scored": true
+  },
+  {
+    "n": 35,
+    "question": "Para  el manejo de la hipertensión además de reducción del sodio en la dieta, usted indica irbesartán 150 mg/día y cuatro semanas después el potasio y la creatinina se mantiene sin cambio. La TA está en 140 /88 mmHg. Su conducta terapéutica de acuerdo a las guías KDIGO sería:",
+    "context": "Mujer de 55 años con hipertensión arterial y diabetes mellitus tipo 2 de 15 años de evolución con control irregular. Antecedente de hipoglucemias frecuentes. TA 150/90 mmHg, glucosa 150 mg/dl, Hb glucosilada 8.9, albúmina 3.9, potasio 4, CO2 18 mEq/L, TFGe 28 ml/min y proteinuria de 4.5g/24 hrs. Su tratamiento desde hace un año incluye atorvastatina, alopurinol, metformina y dapagliflozina ",
+    "options": [
+      "Agregar verapamilo",
+      "Aumentar la dosis de irbesartán",
+      "Agregar furosemide",
+      "Agregar ramipril"
+    ],
+    "key": 1,
+    "explanation": "Titular el ARA II a dosis maxima tolerada y vigilar creatinina y potasio; evitar bloqueo dual.",
+    "reference": "KDIGO ERC 2024",
+    "scored": true
+  },
+  {
+    "n": 36,
+    "question": "De acuerdo a las guías KDIGO 2021, cual sería el objetivo de presión arterial en esta paciente?",
+    "context": "Mujer de 55 años con hipertensión arterial y diabetes mellitus tipo 2 de 15 años de evolución con control irregular. Antecedente de hipoglucemias frecuentes. TA 150/90 mmHg, glucosa 150 mg/dl, Hb glucosilada 8.9, albúmina 3.9, potasio 4, CO2 18 mEq/L, TFGe 28 ml/min y proteinuria de 4.5g/24 hrs. Su tratamiento desde hace un año incluye atorvastatina, alopurinol, metformina y dapagliflozina ",
+    "options": [
+      "<150 mmHg",
+      "<140 mmHg",
+      "<130 mmHg",
+      "<120 mmHg"
+    ],
+    "key": 3,
+    "explanation": "KDIGO 2021, recomendacion 3.1.1 (2B): PAS inferior a 120 si se tolera y con medicion estandarizada.",
+    "reference": "KDIGO PA 2021",
+    "scored": true
+  },
+  {
+    "n": 37,
+    "question": "Hombre de 50 años con infección por virus de hepatitis C genotipo 1a. Última carga viral 100,000 copias/uL. Presenta elevación de creatinina a 1.5 mg/dl (basal 0.9 mg/dl hace 6 meses). TA 130/90 sin signos de hepatopatía avanzada. EGO eritrocitos 40 sc, proteínas 1.5g/24hrs. ¿Cuál es el mecanismo de daño más probable en este paciente?",
+    "context": "",
+    "options": [
+      "Daño pauciinmune al glomérulo",
+      "Depósitos de IgA en mesangio",
+      "Daño directo al podocito",
+      "Depósito de inmunoglobulinas policlonales"
+    ],
+    "key": 3,
+    "explanation": "VHC puede causar GN por inmunocomplejos, a menudo crioglobulinemicos con IgM monoclonal e IgG policlonal; D es aproximada.",
+    "reference": "KDIGO VHC 2022",
+    "scored": true
+  },
+  {
+    "n": 38,
+    "question": "¿Cuál sería el tratamiento más adecuado?",
+    "context": "Hombre de 50 años con infección por virus de hepatitis C genotipo 1a. Última carga viral 100,000 copias/uL. Presenta elevación de creatinina a 1.5 mg/dl (basal 0.9 mg/dl hace 6 meses). TA 130/90 sin signos de hepatopatía avanzada. EGO eritrocitos 40 sc, proteínas 1.5g/24hrs. ",
+    "options": [
+      "Antivirales de acción directa al VHC",
+      "PEG interferón + rivabirina",
+      "Inhibición del SRAA",
+      "Esteroides orales"
+    ],
+    "key": 0,
+    "explanation": "Antivirales directos tratan la causa; inmunosupresion se reserva para escenarios seleccionados graves.",
+    "reference": "KDIGO VHC 2022",
+    "scored": true
+  },
+  {
+    "n": 39,
+    "question": "Mujer de 19 años, primigesta con embarazo de 14 semanas. Inició hace 3 días con edema ++++ hasta medio muslo y presión arterial de 160/104 mmHg. Exámenes a su ingreso creatinina sérica de 1, urea 30, ácido úrico 5, CT 356  y TG 413, Albúmina 1.8. EGO proteínas 300 mg, glucosa 30, sedimento irrelevante. ANA 1:40, C3 y C4 normales. En orina de 24 hrs proteinuria de 16g, USG normal. ¿Cuál es la causa más probable de síndrome nefrótico?",
+    "context": "",
+    "options": [
+      "Glomerulonefritis membrano proliferativa",
+      "Nefropatía lúpica clase IV",
+      "Glomeruloesclerosis focal y segmentaria",
+      "Preeclampsia"
+    ],
+    "key": 2,
+    "explanation": "GEFS es plausible, pero la clinica no permite distinguirla de otras podocitopatias sin biopsia.",
+    "reference": "KDIGO glomerulares 2021",
+    "scored": false
+  },
+  {
+    "n": 40,
+    "question": "¿Cuál sería la conducta inicial más apropiada?",
+    "context": "Mujer de 19 años, primigesta con embarazo de 14 semanas. Inició hace 3 días con edema ++++ hasta medio muslo y presión arterial de 160/104 mmHg. Exámenes a su ingreso creatinina sérica de 1, urea 30, ácido úrico 5, CT 356  y TG 413, Albúmina 1.8. EGO proteínas 300 mg, glucosa 30, sedimento irrelevante. ANA 1:40, C3 y C4 normales. En orina de 24 hrs proteinuria de 16g, USG normal. ",
+    "options": [
+      "Iniciar dieta hipoproteica e hiposódica",
+      "Iniciar esteroide más micofenolato de mofetilo",
+      "Realizar biopsia renal percutánea",
+      "Interrumpir el embarazo"
+    ],
+    "key": 2,
+    "explanation": "Primero estabilizar hipertension grave y valorar riesgos; biopsia temprana si cambia manejo. Micofenolato contraindicado en embarazo.",
+    "reference": "Guia embarazo y enfermedad renal 2019",
+    "scored": true
+  }
+]

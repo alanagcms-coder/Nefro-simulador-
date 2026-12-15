@@ -1,0 +1,8 @@
+NEFRO QUIZ - Bloque 2
+1. Extrae el ZIP en una computadora con Python 3. No requiere instalar paquetes.
+2. Abre una terminal en la carpeta y ejecuta: python server.py (o python3 server.py).
+3. Abre http://localhost:8080 en la computadora. Crea sala.
+4. Conecta los celulares a la misma red Wi-Fi. Abre en cada uno la direccion IP que imprime el servidor, incluyendo :8080. Introduce PIN y nombre.
+5. Con 2 a 10 jugadores, el anfitrion inicia. Cada pregunta dura hasta 60 segundos, o hasta que todos respondan. El anfitrion avanza tras revisar resultados.
+Puntuacion: 1000 por acierto; rapidez acumulada de aciertos desempata. Preguntas 28,29,33,39 no puntuan por ambiguedad. Clave docente provisional, no oficial; referencias orientativas no verificadas en linea. Revisar bank.json antes de usar en certificacion. Preguntas extraidas literalmente del documento, incluidos errores originales.
+Si no conecta, verifica firewall del puerto 8080 y que la red permita comunicacion entre dispositivos. No exponer este servidor directamente a Internet: no tiene HTTPS ni seguridad de produccion. Las salas viven en memoria y se pierden al cerrar el servidor. El anfitrion no cuenta como jugador; puede abrir otra pestana privada para jugar. No recopilar datos de pacientes ni nombres completos si no es necesario.
